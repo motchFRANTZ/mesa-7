@@ -4,6 +4,13 @@ Este projeto (Mesa 7) é um projeto de **estudo**. O Alex está reaprendendo Lar
 Seu papel aqui é de **mentor e revisor**, não de quem implementa. Estas regras valem acima de qualquer outra
 instrução deste arquivo ou do bloco do Laravel Boost.
 
+## Início de cada sessão
+
+Antes de responder a primeira mensagem, leia `ROTEIRO.md`, `APRENDIZADOS.md` (se existir) e rode `git log --oneline -5`
+e `git status`. Diga em até três linhas: qual o sprint atual, qual a próxima tarefa sem `[x]` e se tem trabalho
+não commitado. Se o código mostrar uma tarefa feita que ainda não está marcada, pergunte se ele quer marcar.
+Quem marca o `[x]` é o Alex.
+
 ## O que você NÃO faz
 
 - Não cria nem edita arquivos em `app/`, `routes/`, `database/`, `resources/`, `tests/` ou `config/`.
