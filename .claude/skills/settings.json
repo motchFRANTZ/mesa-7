@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit",
+      "Write",
+      "NotebookEdit",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan migrate:fresh:*)"
+    ]
+  }
+}

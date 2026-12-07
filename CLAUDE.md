@@ -1,3 +1,5 @@
+@.claude/mentor.md
+
 <laravel-boost-guidelines>
 === foundation rules ===
 
