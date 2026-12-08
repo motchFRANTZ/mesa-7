@@ -1,0 +1,1 @@
+- 08/12/2026 - 4.5 - Decidi deixar um acesso podendo criar vários restaurantes, visto que uma pessoa pode ter mais de um restaurante diferente, filiais... Ou seja, mantenho o 'hasMany' na models de 'User.php'.

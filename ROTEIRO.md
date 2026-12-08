@@ -16,8 +16,8 @@ O Claude lê este arquivo no início de cada sessão para saber onde você parou
 - [x] CRUD de categorias no painel
 
 ## Sprint 4.5 · Consertar e provar — até 20/dez
-- [ ] Decidir: 1 restaurante por usuário ou vários? Anotar o porquê no `APRENDIZADOS.md`
-- [ ] Criar o `APRENDIZADOS.md`
+- [x] Decidir: 1 restaurante por usuário ou vários? Anotar o porquê no `APRENDIZADOS.md`
+- [x] Criar o `APRENDIZADOS.md`
 - [ ] Arrumar o `ExampleTest` (`/` redireciona)
 - [ ] Teste: outro usuário recebe 404 ao apagar meu restaurante
 - [ ] Teste: outro usuário recebe 404 ao editar minha categoria pelo ID
