@@ -17,13 +17,13 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::middleware('auth')->group(function () {
-    Route::delete('/logout', [SessionController::class, 'destroy']);
+    Route::delete('/logout', [SessionController::class, 'destroy'])->name('logout');
 
     Route::get('/homepage', function () {
         return view('homepage', [
             'restaurants' => auth()->user()->restaurant,
         ]);
-    });
+    })->name('homepage');
 
     // Restaurants
     Route::get('/restaurant', [RestaurantController::class, 'create']);
