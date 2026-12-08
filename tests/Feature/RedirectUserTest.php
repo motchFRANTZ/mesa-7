@@ -5,7 +5,7 @@ use App\Models\User;
 test('a guest when opening the site redirecting to login url', function () {
     $response = $this->get('/');
 
-    $response->assertRedirect('login');
+    $response->assertRedirect(route('login'));
 });
 
 test('a logged-in user when opening the site redirecting to homepage url', function () {
@@ -13,5 +13,5 @@ test('a logged-in user when opening the site redirecting to homepage url', funct
 
     $response = $this->actingAs($user)->get('/');
 
-    $response->assertRedirect('homepage');
+    $response->assertRedirect(route('homepage'));
 });
