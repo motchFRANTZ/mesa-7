@@ -3,6 +3,7 @@
 namespace Database\Factories;
 
 use App\Models\Restaurant;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -18,7 +19,13 @@ class RestaurantFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'restaurant_name' => fake()->company(),
+            'slug' => fake()->slug(),
+            'phone' => fake()->phoneNumber(),
+            'whatsapp' => fake()->phoneNumber(),
+            'logo_url' => fake()->url(),
+            'description' => fake()->sentence(),
+            'user_id' => User::factory(),
         ];
     }
 }

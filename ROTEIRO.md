@@ -19,7 +19,7 @@ O Claude lê este arquivo no início de cada sessão para saber onde você parou
 - [x] Decidir: 1 restaurante por usuário ou vários? Anotar o porquê no `APRENDIZADOS.md`
 - [x] Criar o `APRENDIZADOS.md`
 - [x] Arrumar o `ExampleTest` (`/` redireciona)
-- [ ] Teste: outro usuário recebe 404 ao apagar meu restaurante
+- [x] Teste: outro usuário recebe 404 ao apagar meu restaurante
 - [ ] Teste: outro usuário recebe 404 ao editar minha categoria pelo ID
 - [ ] Teste: criar categoria sem `sort_order` funciona
 - [ ] Teste: slug duplicado ou com maiúscula é recusado

@@ -58,6 +58,8 @@ class RestaurantController extends Controller
 
     public function destroy(Restaurant $restaurant)
     {
+        FacadesGate::authorize('delete', $restaurant);
+
         $restaurant->delete();
 
         return redirect('/homepage');
