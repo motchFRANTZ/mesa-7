@@ -8,11 +8,11 @@ use Illuminate\Database\Eloquent\Builder;
 trait BelongsToTenant
 {
     /**
-    * O Laravel chama esse metodo sozinho quando um model usa essa trait,
-    * porque o nome bate com o padrão "boot" + nome da trait.
-    * Aqui a gente registra o filtro automático por restaurante e o
-    * preenchimento automático do restaurant_id ao criar um registro.
-    */
+     * O Laravel chama esse metodo sozinho quando um model usa essa trait,
+     * porque o nome bate com o padrão "boot" + nome da trait.
+     * Aqui a gente registra o filtro automático por restaurante e o
+     * preenchimento automático do restaurant_id ao criar um registro.
+     */
     protected static function bootBelongsToTenant(): void
     {
         static::addGlobalScope('tenant', function (Builder $query) {

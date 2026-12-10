@@ -12,12 +12,12 @@ class RegisterController extends Controller
 {
     public function create()
     {
-        return view("auth.register");
+        return view('auth.register');
     }
 
     public function store(Request $request)
     {
-//        dd($request);
+        //        dd($request);
         $request->validate([
             'name' => 'required',
             'email' => 'required|email|unique:users',

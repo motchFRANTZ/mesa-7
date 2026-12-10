@@ -31,11 +31,13 @@ class User extends Authenticatable
         ];
     }
 
-    public function restaurant(): HasMany {
+    public function restaurant(): HasMany
+    {
         return $this->HasMany(Restaurant::class);
     }
 
-    public function isAdmin(User $user) {
+    public function isAdmin(User $user)
+    {
         return $user->id === 1;
     }
 }

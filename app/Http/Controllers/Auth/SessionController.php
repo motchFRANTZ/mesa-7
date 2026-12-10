@@ -15,7 +15,7 @@ class SessionController extends Controller
 
     public function store(Request $request)
     {
-//        dd($request);
+        //        dd($request);
         $validated = $request->validate([
             'email' => 'required|email',
             'password' => 'required',
@@ -38,6 +38,7 @@ class SessionController extends Controller
         auth()->logout();
         $request->session()->invalidate();
         $request->session()->regenerateToken();
+
         return redirect('login');
     }
 }
