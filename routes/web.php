@@ -33,6 +33,7 @@ Route::middleware('auth')->group(function () {
     Route::delete('/restaurant/{restaurant}', [RestaurantController::class, 'destroy'])->where('restaurant', '[a-z0-9-]+')->name('restaurant.destroy');
     Route::get('/restaurant/{restaurant}/panel', [RestaurantController::class, 'panel'])->where('restaurant', '[a-z0-9-]+')->name('panel');
 
+    // Categories
     Route::middleware('restaurant')
         ->prefix('/restaurant/{restaurant}')
         ->where(['restaurant' => '[a-z0-9-]+'])
