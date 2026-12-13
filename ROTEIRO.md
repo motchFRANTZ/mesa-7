@@ -20,7 +20,7 @@ O Claude lê este arquivo no início de cada sessão para saber onde você parou
 - [x] Criar o `APRENDIZADOS.md`
 - [x] Arrumar o `ExampleTest` (`/` redireciona)
 - [x] Teste: outro usuário recebe 404 ao apagar meu restaurante
-- [ ] Teste: outro usuário recebe 404 ao editar minha categoria pelo ID
+- [x] Teste: outro usuário recebe 404 ao editar minha categoria pelo ID
 - [ ] Teste: criar categoria sem `sort_order` funciona
 - [ ] Teste: slug duplicado ou com maiúscula é recusado
 - [ ] Renomear `restaurant()` para `restaurants()` e tirar o `isAdmin` com id fixo

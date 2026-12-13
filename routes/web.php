@@ -38,6 +38,6 @@ Route::middleware('auth')->group(function () {
         ->prefix('/restaurant/{restaurant}')
         ->where(['restaurant' => '[a-z0-9-]+'])
         ->group(function () {
-            Route::resource('categories', CategoryController::class);
+            Route::resource('categories', CategoryController::class)->scoped();
         });
 });
