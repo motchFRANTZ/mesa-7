@@ -6,6 +6,7 @@ use App\Models\Restaurant;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Gate as FacadesGate;
+use Illuminate\Validation\Rule;
 
 class RestaurantController extends Controller
 {
@@ -44,7 +45,7 @@ class RestaurantController extends Controller
         FacadesGate::authorize('update', $restaurant);
         $validated = $request->validate([
             'restaurant_name' => 'required',
-            'slug' => 'required',
+            'slug' => ['required', 'regex:/^[a-z0-9-]+$/', Rule::unique('restaurants', 'slug')->ignore($restaurant->id)],
             'phone' => 'required',
             'whatsapp' => 'required',
             'logo_url' => 'required',

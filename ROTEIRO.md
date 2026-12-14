@@ -22,7 +22,7 @@ O Claude lê este arquivo no início de cada sessão para saber onde você parou
 - [x] Teste: outro usuário recebe 404 ao apagar meu restaurante
 - [x] Teste: outro usuário recebe 404 ao editar minha categoria pelo ID
 - [x] Teste: criar categoria sem `sort_order` funciona
-- [ ] Teste: slug duplicado ou com maiúscula é recusado
+- [x] Teste: slug duplicado ou com maiúscula é recusado
 - [ ] Renomear `restaurant()` para `restaurants()` e tirar o `isAdmin` com id fixo
 - [ ] Reescrever `BelongsToTenant` e `ResolveRestaurant` sem olhar o original
 - [ ] Escrever um parágrafo explicando o tenancy pra um colega júnior

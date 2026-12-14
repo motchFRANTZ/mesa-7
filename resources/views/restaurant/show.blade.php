@@ -38,6 +38,7 @@
                 <div class="flex flex-col w-full">
                     <label class="label">Slug</label>
                     <input type="text" name="slug" class="input w-full" value="{{ $restaurant->slug }}">
+                    <x-forms.error name="slug"/>
                 </div>
             </div>
 
