@@ -10,7 +10,8 @@
 
             <label class="label">Slug</label>
             <input name="slug" type="text" class="input w-full" placeholder="meu-restaurante-incrivel" />
-
+            <x-forms.error name="slug"/>
+            
             <div class="flex flex-col md:flex-row gap-4">
                 <div class="flex flex-col w-full">
                     <label class="label">Telefone</label>

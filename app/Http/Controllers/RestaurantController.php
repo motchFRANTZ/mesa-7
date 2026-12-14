@@ -18,7 +18,7 @@ class RestaurantController extends Controller
     {
         $validated = $request->validate([
             'restaurant_name' => 'required',
-            'slug' => 'required',
+            'slug' => ['required', 'unique:restaurants,slug', 'regex:/^[a-z0-9-]+$/'],
             'phone' => 'required',
             'whatsapp' => 'required',
             'logo_url' => 'required',
